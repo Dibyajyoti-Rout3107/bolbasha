@@ -1,2 +1,2 @@
-# bolbasha
+# BOLBHASA
 it teaches the languages
